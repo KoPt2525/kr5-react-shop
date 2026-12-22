@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>OnlyFollowers — переход</title>
+  </head>
+  <body>
+    <p>Открываем страницу…</p>
+    <script>
+      // This project is deployed under /kr5-react-shop/ on GitHub Pages.
+      const base = "/kr5-react-shop/";
+      const path = location.pathname.startsWith(base)
+        ? location.pathname.slice(base.length - 1)
+        : "/";
+      location.replace(
+        base +
+          "?__route=" +
+          encodeURIComponent(path + location.search + location.hash),
+      );
+    </script>
+  </body>
+</html>
